@@ -1,8 +1,8 @@
 {
   "audit": {
-    "entries": 2212,
-    "latest_verdict_hash": "4818252116f1ce5f8208b4431faa1a26b452552d25b59e9c04b6251caef78b08",
-    "terminal_hash": "055cfadc0f0e69c0417996c594b4f6b2fc60c6df8fc7a9c0aa59f9bdfdd5c3bb",
+    "entries": 2215,
+    "latest_verdict_hash": "5f86fa5313e3d9917380a9beda632926ca09da234a6a94fb1b3b0750efeaffc5",
+    "terminal_hash": "a570b4aa32987e6f774e85f13926c89d3949e79f592a94c408544acce5c69da4",
     "valid": true
   },
   "counter_evidence": [
@@ -11,7 +11,7 @@
     "No out-of-sample, walk-forward, regime, or front-test evidence exists."
   ],
   "cycle": {
-    "id": "8cead875c487",
+    "id": "cd549dcfd6f6",
     "instrument": "GBPUSD",
     "recommendation": "Promote the rule set only to the next controlled research stage if every Decision Court gate passes.",
     "strategy_id": "ORB-LONDON-GBPUSD-001",
@@ -19,7 +19,7 @@
     "verdict": "HOLD"
   },
   "decision": {
-    "adjudicated_at": "2026-11-28T16:49:46.335841+00:00",
+    "adjudicated_at": "2026-11-28T22:45:24.173606+00:00",
     "confidence": 0.562493877226366,
     "evidence_weight": 0.5833333333333333,
     "gates": [
@@ -141,10 +141,10 @@
       "dataset": "ATH-DAT-D923A2000FDA58017D11DBDE",
       "experiment": "ATH-EXP-F4FB8A8623B7C7F4612F4F30",
       "strategy": "ATH-STR-F35DF5D13E3C7B3A334C7974",
-      "validation_result": "ATH-VAL-F88A8D8A18C802260CD5761F"
+      "validation_result": "ATH-VAL-D254C9D5E415E25BAEDA9DDC"
     },
-    "entries": 738,
-    "ledger_links": 738,
+    "entries": 739,
+    "ledger_links": 739,
     "record_ids": [
       "ATH-DAT-D923A2000FDA58017D11DBDE",
       "ATH-EXP-F4FB8A8623B7C7F4612F4F30",
@@ -739,6 +739,7 @@
       "ATH-VAL-D15921665C3AE030E558E4DB",
       "ATH-VAL-D189D6366762457AD5361DEA",
       "ATH-VAL-D1D72CB0317B6F11F1D9B1C4",
+      "ATH-VAL-D254C9D5E415E25BAEDA9DDC",
       "ATH-VAL-D29A6533116AB46AC8EFA844",
       "ATH-VAL-D2DFD7983A06FE9764ADDCE4",
       "ATH-VAL-D2F848746780E9016B66BA12",
@@ -896,9 +897,9 @@
       "paper": 0,
       "research_card": 0,
       "strategy": 1,
-      "validation_result": 735
+      "validation_result": 736
     },
-    "register_sha256": "502339412e339391095ccad3522bebffb367c92a3bf281af288dc2aa3e20fcf4",
+    "register_sha256": "0b066bfd9d45ed33ef2147f7e4dc0bb87d6472c514e71d9bf851eeb6bde56edb",
     "schema_version": 1,
     "valid": true
   },
@@ -924,5 +925,5 @@
   "schema_version": 1,
   "state": "OPERATIONAL",
   "system": "ATHENA",
-  "updated_at": "2026-11-28T16:49:47.297238+00:00"
+  "updated_at": "2026-11-28T22:45:25.012196+00:00"
 }
